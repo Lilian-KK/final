@@ -1,0 +1,12 @@
+# REQUIRED: this folder sits inside the web root (…/USERNAME/form/), so this
+# file is what keeps config.php and the submission logs in storage/ private.
+# It blocks every web request to the folder (Apache 2.4 and 2.2 syntax).
+# Upload it too. Dotfiles are often hidden in FTP clients and Finder.
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+</IfModule>
+Options -Indexes

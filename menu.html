@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu – Boba Bubble</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manjari:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/products.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/menu.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="site-brand" href="index.html">
+      <img src="images/logo-w-text-long.svg" width="340" height="54" alt="Boba Bubble">
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="cart.html">Cart</a>
+      <a href="menu.html" aria-current="page">Menu</a>
+      <a href="contact.html">Contact</a>
+      <a href="about.html">About Us</a>
+    </nav>
+  </header>
+
+  <main class="menu-page">
+    <div class="menu-inner">
+      <h1 class="menu-title">Menu</h1>
+
+      <!-- Category filter: "All drinks" or one type at a time -->
+      <div class="filters" role="group" aria-label="Filter drinks by type" data-filters>
+        <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All drinks</button>
+        <button type="button" class="filter-btn" data-filter="milk-tea" aria-pressed="false">Milk tea</button>
+        <button type="button" class="filter-btn" data-filter="freshly-brewed" aria-pressed="false">Freshly brewed</button>
+        <button type="button" class="filter-btn" data-filter="fruit-drinks" aria-pressed="false">Fruit drinks</button>
+        <button type="button" class="filter-btn" data-filter="specialty" aria-pressed="false">Specialty</button>
+      </div>
+
+      <!-- Sections + drink cards are built by js/menu.js from js/products.js -->
+      <div class="menu-sections" data-menu-sections></div>
+
+      <p class="visually-hidden" role="status" aria-live="polite" data-cart-status></p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-info">
+      <div class="footer-group">
+        <p>Meet us in Person at</p>
+        <p><a class="footer-address" href="https://www.google.com/maps/search/?api=1&amp;query=1235+Broadway,+New+York,+NY+10001" target="_blank" rel="noopener">1235 Broadway, New York, NY 10001</a></p>
+      </div>
+      <div class="footer-group">
+        <p>Or find us Online</p>
+        <ul class="socials">
+          <li><a href="#" aria-label="TikTok"><img src="images/tiktok.svg" width="30" height="30" alt=""></a></li>
+          <li><a href="#" aria-label="Twitter"><img src="images/twitter.svg" width="30" height="30" alt=""></a></li>
+          <li><a href="#" aria-label="Instagram"><img src="images/instagram.svg" width="30" height="30" alt=""></a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Style guide: reachable only by typing styleguide.html. Not linked anywhere and kept out of search engines. -->
+  <meta name="robots" content="noindex, nofollow">
+  <title>Style Guide – Boba Bubble</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manjari:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="site-brand" href="index.html">
+      <img src="images/logo-w-text-long.svg" width="340" height="54" alt="Boba Bubble">
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="cart.html">Cart</a>
+      <a href="menu.html">Menu</a>
+      <a href="contact.html">Contact</a>
+      <a href="about.html">About Us</a>
+    </nav>
+  </header>
+
+  <main class="styleguide-page">
+    <div class="styleguide-inner">
+      <header class="sg-intro">
+        <h1 class="menu-title">Style Guide</h1>
+        <p>The colors, type, components and rules behind the Boba Bubble site. Every sample below uses the live site stylesheet, so this page stays in step with the site.</p>
+        <nav class="sg-toc" aria-label="Style guide sections">
+          <a href="#colors">Colors</a>
+          <a href="#type">Typography</a>
+          <a href="#logos">Logos</a>
+          <a href="#buttons">Buttons</a>
+          <a href="#forms">Forms</a>
+          <a href="#cards">Cards</a>
+          <a href="#icons">Icons</a>
+          <a href="#shape">Shape &amp; depth</a>
+          <a href="#layout">Layout</a>
+        </nav>
+      </header>
+
+      <!-- ===== Colors ===== -->
+      <section class="panel sg-section" id="colors" aria-labelledby="colors-heading">
+        <h2 id="colors-heading" class="panel-title">Colors</h2>
+        <hr class="panel-divider">
+        <h3 class="sg-label">Brand</h3>
+        <ul class="sg-swatches">
+          <li><span class="sg-chip" style="background: var(--color-red)"></span>
+            <strong>Red</strong><code>#B13327</code><code>--color-red</code><span>Text, buttons, links, dots</span></li>
+          <li><span class="sg-chip" style="background: var(--color-main)"></span>
+            <strong>Main pink</strong><code>#D5A3A6</code><code>--color-main</code><span>Page body behind content</span></li>
+          <li><span class="sg-chip" style="background: var(--color-card)"></span>
+            <strong>Card orange</strong><code>#EEB387</code><code>--color-card</code><span>Drink cards, form fields</span></li>
+          <li><span class="sg-chip" style="background: var(--color-header)"></span>
+            <strong>Header blush</strong><code>#EDCFC7</code><code>--color-header</code><span>Header, panels, pills</span></li>
+          <li><span class="sg-chip" style="background: var(--color-page)"></span>
+            <strong>Page</strong><code>#E6DDE0</code><code>--color-page</code><span>Document background</span></li>
+          <li><span class="sg-chip" style="background: var(--color-white)"></span>
+            <strong>White</strong><code>#FFFFFF</code><code>--color-white</code><span>Text on red and on cards</span></li>
+        </ul>
+        <h3 class="sg-label">Supporting</h3>
+        <ul class="sg-swatches">
+          <li><span class="sg-chip" style="background: #f5ddd6"></span>
+            <strong>Hover tint</strong><code>#F5DDD6</code><span>Hover on light buttons and pills</span></li>
+          <li><span class="sg-chip" style="background: rgba(177, 51, 39, .3)"></span>
+            <strong>Divider</strong><code>Red at 30%</code><span>Panel and summary rules</span></li>
+          <li><span class="sg-chip" style="background: #7d0f06"></span>
+            <strong>Error</strong><code>#7D0F06</code><span>Form errors</span></li>
+          <li><span class="sg-chip" style="background: #1b5e20"></span>
+            <strong>Success</strong><code>#1B5E20</code><span>Form sent message</span></li>
+        </ul>
+        <h3 class="sg-label">Top gradient</h3>
+        <div class="sg-gradient" role="img" aria-label="Pink gradient fading into the main pink"></div>
+        <p class="sg-note"><code>images/menu-fade.png</code> sits across the top 299px of every inner page, over Main pink.</p>
+      </section>
+
+      <!-- ===== Typography ===== -->
+      <section class="panel sg-section" id="type" aria-labelledby="type-heading">
+        <h2 id="type-heading" class="panel-title">Typography</h2>
+        <hr class="panel-divider">
+        <p class="sg-note"><strong>Manjari</strong>, Regular 400 and Bold 700, from Google Fonts. Every size is in rem; body text is 1rem (16px). Sizes are about two-thirds of the Figma file.</p>
+        <dl class="sg-type">
+          <div><dt>Page title · 4rem bold</dt><dd style="font-size: 4rem; font-weight: 700; line-height: 1">Our Menu</dd></div>
+          <div><dt>Drink name · 2.5rem bold</dt><dd style="font-size: 2.5rem; font-weight: 700; line-height: 2.75rem">Peach yogurt drink</dd></div>
+          <div><dt>Navigation · 2.25rem</dt><dd style="font-size: 2.25rem; line-height: 1">Menu</dd></div>
+          <div><dt>Section / panel title · 2.25rem bold</dt><dd style="font-size: 2.25rem; font-weight: 700; line-height: 2.5rem">Fruit drinks</dd></div>
+          <div><dt>Card name · 1.875rem bold</dt><dd style="font-size: 1.875rem; font-weight: 700; line-height: 2.125rem">Taro smoothie</dd></div>
+          <div><dt>Price · 1.5rem bold</dt><dd style="font-size: 1.5rem; font-weight: 700">$6.00</dd></div>
+          <div><dt>Button / option title · 1.375rem</dt><dd style="font-size: 1.375rem; line-height: 1">Quick add</dd></div>
+          <div><dt>Body · 1rem</dt><dd style="font-size: 1rem; line-height: 1.5rem">Sweet peach shaken with creamy yogurt. Fruity, tangy and refreshing.</dd></div>
+          <div><dt>Label · 1rem uppercase</dt><dd style="font-size: 1rem; letter-spacing: .04em; text-transform: uppercase">Fruit drinks</dd></div>
+          <div><dt>Footer · .75rem</dt><dd style="font-size: .75rem">1235 Broadway, New York, NY 10001</dd></div>
+        </dl>
+        <p class="sg-note">On phones, page titles drop to 3rem and card names to 1.5rem.</p>
+      </section>
+
+      <!-- ===== Logos ===== -->
+      <section class="panel sg-section" id="logos" aria-labelledby="logos-heading">
+        <h2 id="logos-heading" class="panel-title">Logos</h2>
+        <hr class="panel-divider">
+        <div class="sg-row sg-row--logos">
+          <figure class="sg-figure">
+            <div class="sg-logo-box"><img src="images/logo-w-text-long.svg" width="340" height="54" alt="Boba Bubble long logo"></div>
+            <figcaption><code>logo-w-text-long.svg</code> Header on every page. 48px tall (36px under 960px).</figcaption>
+          </figure>
+          <figure class="sg-figure">
+            <div class="sg-logo-box"><img src="images/logo.svg" class="sg-logo-mark" alt="Boba Bubble mark"></div>
+            <figcaption><code>logo.svg</code> Homepage hero.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ===== Buttons ===== -->
+      <section class="panel sg-section" id="buttons" aria-labelledby="buttons-heading">
+        <h2 id="buttons-heading" class="panel-title">Buttons &amp; controls</h2>
+        <hr class="panel-divider">
+
+        <h3 class="sg-label">Primary</h3>
+        <div class="sg-row sg-row--dark">
+          <a class="btn-order" href="#buttons">Order now</a>
+          <button type="button" class="btn-pill">Checkout</button>
+          <button type="button" class="btn-add sg-auto">Quick add</button>
+          <button type="button" class="btn-add sg-auto" disabled>Added!</button>
+        </div>
+        <p class="sg-note"><code>.btn-order</code> homepage cards · <code>.btn-pill</code> cart, contact, drink page · <code>.btn-add</code> menu cards (disabled for 2s after adding). Hover brightens and grows slightly.</p>
+
+        <h3 class="sg-label">Secondary</h3>
+        <div class="sg-row">
+          <button type="button" class="btn-secondary">Keep my drinks</button>
+          <button type="button" class="view-toggle">View all</button>
+          <button type="button" class="cart-remove">Remove</button>
+          <button type="button" class="summary-toggle">Hide summary</button>
+        </div>
+
+        <h3 class="sg-label">Filters</h3>
+        <div class="filters sg-left sg-stage">
+          <button type="button" class="filter-btn" aria-pressed="true">All</button>
+          <button type="button" class="filter-btn" aria-pressed="false">Milk tea</button>
+          <button type="button" class="filter-btn" aria-pressed="false">Fruit drinks</button>
+        </div>
+        <p class="sg-note">Selected filter is red with white text; the rest are blush.</p>
+
+        <h3 class="sg-label">Quantity</h3>
+        <div class="sg-row sg-stage">
+          <div class="qty" role="group" aria-label="Quantity sample">
+            <button type="button" class="qty-btn" disabled aria-label="Fewer">−</button>
+            <span class="qty-value">1</span>
+            <button type="button" class="qty-btn" aria-label="More">+</button>
+          </div>
+          <div class="qty qty--large" role="group" aria-label="Large quantity sample">
+            <button type="button" class="qty-btn" aria-label="Fewer">−</button>
+            <span class="qty-value">3</span>
+            <button type="button" class="qty-btn" aria-label="More">+</button>
+          </div>
+        </div>
+
+        <h3 class="sg-label">Carousel dots</h3>
+        <div class="carousel-dots sg-stage" role="group" aria-label="Dots sample">
+          <button type="button" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" aria-label="Slide 2"></button>
+          <button type="button" aria-label="Slide 3"></button>
+        </div>
+        <p class="sg-note">Filled dot is the current slide. Carousels change every 3 seconds.</p>
+      </section>
+
+      <!-- ===== Forms ===== -->
+      <section class="panel sg-section" id="forms" aria-labelledby="forms-heading">
+        <h2 id="forms-heading" class="panel-title">Forms</h2>
+        <hr class="panel-divider">
+        <div class="sg-columns">
+          <div class="contact-form sg-form">
+            <h3 class="sg-label">Contact fields</h3>
+            <div>
+              <label class="visually-hidden" for="sg-name">Name</label>
+              <input id="sg-name" type="text" placeholder="Name">
+            </div>
+            <div>
+              <label class="visually-hidden" for="sg-email">Email</label>
+              <input id="sg-email" type="email" value="maya@" aria-invalid="true" aria-describedby="sg-email-error">
+              <p class="field-error" id="sg-email-error">Please enter a valid email address.</p>
+            </div>
+            <p class="form-status is-success">Thanks! Your message was sent.</p>
+            <p class="form-status is-error">Something went wrong. Please try again.</p>
+          </div>
+
+          <div class="drink-order sg-form sg-stage">
+            <fieldset class="option-group">
+              <legend>Sweetness</legend>
+              <div class="option-pills">
+                <label><input type="radio" name="sg-sweet" value="Less sweet"><span>Less sweet</span></label>
+                <label><input type="radio" name="sg-sweet" value="Regular" checked><span>Regular</span></label>
+                <label><input type="radio" name="sg-sweet" value="Extra sweet"><span>Extra sweet</span></label>
+              </div>
+            </fieldset>
+            <div class="option-group">
+              <label class="option-title" for="sg-note">Anything else?</label>
+              <textarea id="sg-note" placeholder="Add a note (optional)"></textarea>
+            </div>
+            <p class="drink-included"><span>Pearls included</span><span>No extra cost</span></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Cards ===== -->
+      <section class="panel sg-section" id="cards" aria-labelledby="cards-heading">
+        <h2 id="cards-heading" class="panel-title">Cards &amp; containers</h2>
+        <hr class="panel-divider">
+
+        <h3 class="sg-label">Menu card</h3>
+        <ul class="menu-grid sg-menu-grid">
+          <li class="menu-item">
+            <div class="item-details">
+              <div class="item-name-price">
+                <h4 class="item-name"><a class="item-link" href="drink.html?id=peach-yogurt-drink">Peach yogurt drink</a></h4>
+                <p class="item-price">$6.00</p>
+              </div>
+              <button type="button" class="btn-add">Quick add</button>
+            </div>
+            <img class="item-photo" src="images/menu/peach-yogurt-drink.png" alt="" loading="lazy">
+          </li>
+        </ul>
+        <p class="sg-note">Orange card, 50px corners, 260px tall. The drink overhangs the card and is centered vertically. The whole card links to the drink page and lifts on hover.</p>
+
+        <h3 class="sg-label">Panel</h3>
+        <div class="panel sg-panel-sample">
+          <h4 class="panel-title">Panel title</h4>
+          <hr class="panel-divider">
+          <p>Panels have 40px corners and are blush on the site (shown lighter here so it stands out from this guide’s own panels). Used for the contact form, map, hours and order summary.</p>
+        </div>
+
+        <h3 class="sg-label">Warning box</h3>
+        <div class="warning-box sg-warning">
+          <div class="warning-inner">
+            <h4 class="warning-title">Clear your cart?</h4>
+            <p class="warning-text">This will remove every drink from your cart. This can’t be undone.</p>
+            <div class="warning-actions">
+              <button type="button" class="btn-secondary">Keep my drinks</button>
+              <button type="button" class="btn-pill">Clear cart</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Icons ===== -->
+      <section class="panel sg-section" id="icons" aria-labelledby="icons-heading">
+        <h2 id="icons-heading" class="panel-title">Icons</h2>
+        <hr class="panel-divider">
+        <div class="sg-row sg-row--dark sg-icons">
+          <figure><img src="images/tiktok.svg" width="30" height="30" alt="TikTok"><figcaption>TikTok</figcaption></figure>
+          <figure><img src="images/twitter.svg" width="30" height="30" alt="Twitter"><figcaption>Twitter</figcaption></figure>
+          <figure><img src="images/instagram.svg" width="30" height="30" alt="Instagram"><figcaption>Instagram</figcaption></figure>
+        </div>
+        <p class="sg-note">30px social icons in the footer, each linked with an aria-label.</p>
+      </section>
+
+      <!-- ===== Shape & depth ===== -->
+      <section class="panel sg-section" id="shape" aria-labelledby="shape-heading">
+        <h2 id="shape-heading" class="panel-title">Shape &amp; depth</h2>
+        <hr class="panel-divider">
+        <h3 class="sg-label">Corner radius</h3>
+        <ul class="sg-radii">
+          <li><span style="border-radius: 12px"></span>12px<small>Form inputs</small></li>
+          <li><span style="border-radius: 20px"></span>20px<small>Textarea, included box</small></li>
+          <li><span style="border-radius: 40px"></span>40px<small>Panels, dialogs</small></li>
+          <li><span style="border-radius: 48px"></span>48px<small>Drink showcase</small></li>
+          <li><span style="border-radius: 50px"></span>50px<small>Cards</small></li>
+          <li><span style="border-radius: 100px"></span>100px<small>Pill buttons</small></li>
+        </ul>
+        <h3 class="sg-label">Shadows</h3>
+        <ul class="sg-shadows">
+          <li><span style="box-shadow: 0 2px 8px rgba(80, 20, 20, .15)"></span>Small<small>0 2px 8px</small></li>
+          <li><span style="box-shadow: 0 6px 20px rgba(80, 20, 20, .2)"></span>Medium<small>0 6px 20px</small></li>
+          <li><span style="box-shadow: 0 10px 24px rgba(120, 40, 40, .18)"></span>Card hover<small>0 10px 24px</small></li>
+          <li><span style="box-shadow: 0 20px 60px rgba(80, 20, 20, .3)"></span>Dialog<small>0 20px 60px</small></li>
+        </ul>
+      </section>
+
+      <!-- ===== Layout ===== -->
+      <section class="panel sg-section" id="layout" aria-labelledby="layout-heading">
+        <h2 id="layout-heading" class="panel-title">Layout</h2>
+        <hr class="panel-divider">
+        <dl class="sg-specs">
+          <div><dt>Content width</dt><dd>1040px max, 16px side margins</dd></div>
+          <div><dt>Section gap</dt><dd>40px between blocks, 80px between menu sections</dd></div>
+          <div><dt>Page padding</dt><dd>64px top, 120px bottom</dd></div>
+          <div><dt>Header</dt><dd>70px tall; links wrap below the logo under 760px</dd></div>
+        </dl>
+        <h3 class="sg-label">Breakpoints</h3>
+        <dl class="sg-specs">
+          <div><dt>1240px</dt><dd>Menu goes to one column</dd></div>
+          <div><dt>1000px</dt><dd>Cart summary moves below the drinks</dd></div>
+          <div><dt>960px</dt><dd>Smaller nav, logo and homepage cards</dd></div>
+          <div><dt>860px</dt><dd>Contact, About and Drink pages stack</dd></div>
+          <div><dt>760px</dt><dd>Header wraps</dd></div>
+          <div><dt>600px</dt><dd>Phone type sizes</dd></div>
+          <div><dt>520px</dt><dd>Smallest nav and homepage cards</dd></div>
+        </dl>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-info">
+      <div class="footer-group">
+        <p>Meet us in Person at</p>
+        <p><a class="footer-address" href="https://www.google.com/maps/search/?api=1&amp;query=1235+Broadway,+New+York,+NY+10001" target="_blank" rel="noopener">1235 Broadway, New York, NY 10001</a></p>
+      </div>
+      <div class="footer-group">
+        <p>Or find us Online</p>
+        <ul class="socials">
+          <li><a href="#" aria-label="TikTok"><img src="images/tiktok.svg" width="30" height="30" alt=""></a></li>
+          <li><a href="#" aria-label="Twitter"><img src="images/twitter.svg" width="30" height="30" alt=""></a></li>
+          <li><a href="#" aria-label="Instagram"><img src="images/instagram.svg" width="30" height="30" alt=""></a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

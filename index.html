@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Boba Bubble</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manjari:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Main">
+      <a href="cart.html">Cart</a>
+      <a href="menu.html">Menu</a>
+      <a href="contact.html">Contact</a>
+      <a href="about.html">About Us</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <video class="hero-video" autoplay muted loop playsinline
+             poster="images/hero-video-poster.png" aria-hidden="true">
+        <source src="images/hero-video.mp4" type="video/mp4">
+      </video>
+      <img class="hero-fade" src="images/hero-fade.png" alt="">
+
+      <a class="hero-logo" href="index.html">
+        <img src="images/logo.svg" width="439" height="233" alt="Boba Bubble">
+      </a>
+
+      <div class="hero-card">
+        <div class="hero-card-text">
+          <h1 class="hero-heading">New!</h1>
+          <p class="hero-sub">Yogurt Peach Drink</p>
+        </div>
+        <img class="hero-drink" src="images/menu/peach-yogurt-drink.png" width="410" height="645" alt="Yogurt Peach Drink">
+      </div>
+    </section>
+
+    <!-- ITEM CARDS -->
+    <section class="cards">
+
+      <!-- Scroll-driven slider: the stage stays pinned while each card
+           slides in from the left and out to the right, one at a time. -->
+      <div class="slider">
+        <div class="slider-stage">
+
+          <article class="card card--slide">
+            <div class="card-text">
+              <h2 class="card-heading">Get a classic?</h2>
+              <p class="card-sub">Brown Sugar Black Milk Tea with Tapioca Pearls</p>
+              <a class="btn-order" href="cart.html?item=brown-sugar-black-milk-tea-with-pearls"
+                 data-item="brown-sugar-black-milk-tea-with-pearls" data-name="Brown Sugar Black Milk Tea with Tapioca Pearls">Order</a>
+            </div>
+            <div class="card-img card-img--1">
+              <img src="images/brown-sugar-milk-tea.png" alt="Brown Sugar Black Milk Tea with Tapioca Pearls">
+            </div>
+          </article>
+
+          <article class="card card--slide">
+            <div class="card-text">
+              <h2 class="card-heading">Or try<br>something fancy?</h2>
+              <p class="card-sub">Crème Brûlée Strawberry Latte</p>
+              <a class="btn-order" href="cart.html?item=creme-brulee-strawberry-latte"
+                 data-item="creme-brulee-strawberry-latte" data-name="Crème Brûlée Strawberry Latte">Order</a>
+            </div>
+            <div class="card-img card-img--2">
+              <img src="images/creme-brulee-strawberry-latte.png" alt="Crème Brûlée Strawberry Latte">
+            </div>
+          </article>
+
+          <!-- Carousel card: drink image + name rotate every 5 seconds -->
+          <article class="card card--slide card--carousel" data-carousel>
+            <div class="card-text">
+              <h2 class="card-heading">The possibilities are endless!</h2>
+              <p class="card-sub" data-carousel-name>Caramel Black Milk Tea</p>
+              <a class="btn-order" href="cart.html?item=caramel-black-milk-tea" data-carousel-btn
+                 data-item="caramel-black-milk-tea" data-name="Caramel Black Milk Tea">Order</a>
+              <div class="carousel-dots" data-carousel-dots role="group" aria-label="Choose a drink"></div>
+            </div>
+            <div class="card-img card-img--3">
+              <img class="is-active" src="images/caramel-black-milk-tea.png" alt="Caramel Black Milk Tea"
+                   data-item="caramel-black-milk-tea" data-name="Caramel Black Milk Tea" style="--img-top:-18.7%">
+              <img src="images/matcha-tea-latte.png" alt="Matcha Tea Latte"
+                   data-item="matcha-tea-latte" data-name="Matcha Tea Latte">
+              <img src="images/earl-grey-tea.png" alt="Earl Grey Tea"
+                   data-item="earl-grey-tea" data-name="Earl Grey Tea">
+              <img src="images/honey-green-tea.png" alt="Honey Green Tea"
+                   data-item="honey-green-tea" data-name="Honey Green Tea">
+              <img src="images/milk-foam-peach-slush.png" alt="Peach Slush with Star Jelly"
+                   data-item="milk-foam-peach-slush-with-star-jelly" data-name="Peach Slush with Star Jelly">
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <article class="card card--cta">
+        <div class="card-text">
+          <h2 class="cta-heading">What are you waiting for?</h2>
+          <p class="cta-sub">Place an order now!</p>
+          <a class="btn-order" href="menu.html">Order</a>
+        </div>
+      </article>
+
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-info">
+      <div class="footer-group">
+        <p>Meet us in Person at</p>
+        <p><a class="footer-address" href="https://www.google.com/maps/search/?api=1&amp;query=1235+Broadway,+New+York,+NY+10001" target="_blank" rel="noopener">1235 Broadway, New York, NY 10001</a></p>
+      </div>
+      <div class="footer-group">
+        <p>Or find us Online</p>
+        <ul class="socials">
+          <li><a href="#" aria-label="TikTok"><img src="images/tiktok.svg" width="30" height="30" alt=""></a></li>
+          <li><a href="#" aria-label="Twitter"><img src="images/twitter.svg" width="30" height="30" alt=""></a></li>
+          <li><a href="#" aria-label="Instagram"><img src="images/instagram.svg" width="30" height="30" alt=""></a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

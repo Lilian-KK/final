@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cart – Boba Bubble</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manjari:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/products.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/cart.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="site-brand" href="index.html">
+      <img src="images/logo-w-text-long.svg" width="340" height="54" alt="Boba Bubble">
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="cart.html" aria-current="page">Cart</a>
+      <a href="menu.html">Menu</a>
+      <a href="contact.html">Contact</a>
+      <a href="about.html">About Us</a>
+    </nav>
+  </header>
+
+  <main class="cart-page">
+    <div class="cart-inner">
+      <div class="cart-heading">
+        <h1 class="cart-title">Cart</h1>
+        <p class="cart-count" data-cart-count></p>
+      </div>
+
+      <!-- Filled in by js/cart.js from the saved cart + js/products.js -->
+      <div class="cart-layout" data-cart-layout>
+        <section class="cart-items" aria-label="Drinks in your cart">
+          <ul class="cart-list" data-cart-list></ul>
+          <div class="cart-actions">
+            <a class="btn-pill" href="menu.html">Continue shopping</a>
+            <button type="button" class="btn-pill" data-clear-cart>Clear entire cart</button>
+          </div>
+        </section>
+
+        <aside class="order-summary" aria-labelledby="summary-heading">
+          <div class="summary-head">
+            <h2 id="summary-heading" class="summary-title">Order summary</h2>
+            <button type="button" class="summary-toggle" aria-expanded="true" aria-controls="summary-details"
+                    data-summary-toggle>Hide summary</button>
+          </div>
+          <!-- Itemized drinks: collapsed/expanded by the Hide/Show summary button -->
+          <div class="summary-details" id="summary-details" data-summary-details>
+            <ul class="summary-lines" data-summary-lines></ul>
+            <hr class="summary-divider">
+          </div>
+          <dl class="summary-totals">
+            <div class="summary-row summary-row--discount" data-discount-row hidden>
+              <dt data-discount-label>Promo</dt>
+              <dd data-discount></dd>
+            </div>
+            <div class="summary-row summary-row--total">
+              <dt data-total-label>Subtotal</dt>
+              <dd data-subtotal></dd>
+            </div>
+          </dl>
+
+          <form class="promo" data-promo-form novalidate>
+            <label for="promo-code">Have a promo code?</label>
+            <div class="promo-fields">
+              <input id="promo-code" name="promo" type="text" placeholder="Enter code" autocomplete="off"
+                     aria-describedby="promo-message">
+              <button type="submit" class="promo-apply">Apply</button>
+            </div>
+            <p id="promo-message" class="promo-message" role="status" aria-live="polite" data-promo-message></p>
+          </form>
+
+          <button type="button" class="btn-pill btn-checkout" data-checkout>Checkout</button>
+        </aside>
+      </div>
+
+      <!-- Shown when the cart has nothing in it -->
+      <div class="cart-empty" data-cart-empty hidden>
+        <p class="cart-empty-text" data-empty-text>Your cart is empty.</p>
+        <a class="btn-pill" href="menu.html">Browse the menu</a>
+      </div>
+
+      <p class="visually-hidden" role="status" aria-live="polite" data-cart-status></p>
+
+      <!-- Warning shown before clearing the whole cart -->
+      <dialog class="warning-box" aria-labelledby="clear-title" aria-describedby="clear-text" data-clear-dialog>
+        <form method="dialog" class="warning-inner">
+          <h2 id="clear-title" class="warning-title">Clear your cart?</h2>
+          <p id="clear-text" class="warning-text" data-clear-text>This will remove every drink from your cart. This can’t be undone.</p>
+          <div class="warning-actions">
+            <button type="submit" value="cancel" class="btn-secondary" autofocus>Keep my drinks</button>
+            <button type="submit" value="confirm" class="btn-pill">Clear cart</button>
+          </div>
+        </form>
+      </dialog>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-info">
+      <div class="footer-group">
+        <p>Meet us in Person at</p>
+        <p><a class="footer-address" href="https://www.google.com/maps/search/?api=1&amp;query=1235+Broadway,+New+York,+NY+10001" target="_blank" rel="noopener">1235 Broadway, New York, NY 10001</a></p>
+      </div>
+      <div class="footer-group">
+        <p>Or find us Online</p>
+        <ul class="socials">
+          <li><a href="#" aria-label="TikTok"><img src="images/tiktok.svg" width="30" height="30" alt=""></a></li>
+          <li><a href="#" aria-label="Twitter"><img src="images/twitter.svg" width="30" height="30" alt=""></a></li>
+          <li><a href="#" aria-label="Instagram"><img src="images/instagram.svg" width="30" height="30" alt=""></a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

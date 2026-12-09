@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact – Boba Bubble</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manjari:wght@400;700&display=swap" rel="stylesheet">
+  <!-- MapLibre GL JS (open-source map library) -->
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/contact-page.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="site-brand" href="index.html">
+      <img src="images/logo-w-text-long.svg" width="340" height="54" alt="Boba Bubble">
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="cart.html">Cart</a>
+      <a href="menu.html">Menu</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+      <a href="about.html">About Us</a>
+    </nav>
+  </header>
+
+  <main class="contact-page">
+    <div class="contact-inner">
+      <h1 class="contact-title">Contact us!</h1>
+
+      <!-- Contact form: posts to the instructor's back end in form/ (see STUDENT-AI-GUIDE.md).
+           Keep the field names, action, method, novalidate and honeypot exactly as they are. -->
+      <section class="panel" aria-labelledby="form-heading">
+        <h2 id="form-heading" class="panel-title">Have a question or comment? Let us know!</h2>
+        <hr class="panel-divider">
+
+        <form id="contact-form" class="contact-form"
+              action="form/contact.php"
+              method="post" novalidate>
+
+          <div class="field">
+            <label for="cf-name" class="visually-hidden">Name</label>
+            <input id="cf-name" name="name" type="text" required maxlength="100"
+                   autocomplete="name" placeholder="Name" aria-describedby="cf-name-error">
+            <p class="field-error" id="cf-name-error" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="cf-email" class="visually-hidden">Email</label>
+            <input id="cf-email" name="email" type="email" required maxlength="254"
+                   autocomplete="email" placeholder="Email" aria-describedby="cf-email-error">
+            <p class="field-error" id="cf-email-error" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="cf-note" class="visually-hidden">Message (optional)</label>
+            <textarea id="cf-note" name="note" rows="6" maxlength="5000"
+                      placeholder="Message (optional)" aria-describedby="cf-note-error"></textarea>
+            <p class="field-error" id="cf-note-error" hidden></p>
+          </div>
+
+          <!-- Spam trap: hidden from people and screen readers. Leave it empty and keep it exactly like this. -->
+          <div class="hp-field" aria-hidden="true">
+            <label for="cf-website">Website</label>
+            <input id="cf-website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+
+          <button type="submit" class="btn-pill">Submit</button>
+
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <div class="contact-columns">
+        <section class="panel" aria-labelledby="map-heading">
+          <h2 id="map-heading" class="panel-title">Find us here!</h2>
+          <hr class="panel-divider">
+          <div class="map" id="store-map" role="region" aria-label="Map showing Boba Bubble at 1235 Broadway, New York"
+               data-map>
+            <p class="map-fallback">The map couldn’t load. Boba Bubble is at 1235 Broadway, New York, NY 10001.</p>
+          </div>
+        </section>
+
+        <section class="panel" aria-labelledby="hours-heading">
+          <h2 id="hours-heading" class="panel-title">Hours</h2>
+          <hr class="panel-divider">
+          <dl class="hours" data-hours>
+            <div class="hours-row" data-day="0"><dt>Sunday</dt><dd>10AM – 10PM</dd></div>
+            <div class="hours-row" data-day="1"><dt>Monday</dt><dd>10AM – 10PM</dd></div>
+            <div class="hours-row" data-day="2"><dt>Tuesday</dt><dd>10AM – 10PM</dd></div>
+            <div class="hours-row" data-day="3"><dt>Wednesday</dt><dd>10AM – 10PM</dd></div>
+            <div class="hours-row" data-day="4"><dt>Thursday</dt><dd>10AM – 10PM</dd></div>
+            <div class="hours-row" data-day="5"><dt>Friday</dt><dd>10AM – 10PM</dd></div>
+            <div class="hours-row" data-day="6"><dt>Saturday</dt><dd>10AM – 10PM</dd></div>
+          </dl>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-info">
+      <div class="footer-group">
+        <p>Meet us in Person at</p>
+        <p><a class="footer-address" href="https://www.google.com/maps/search/?api=1&amp;query=1235+Broadway,+New+York,+NY+10001" target="_blank" rel="noopener">1235 Broadway, New York, NY 10001</a></p>
+      </div>
+      <div class="footer-group">
+        <p>Or find us Online</p>
+        <ul class="socials">
+          <li><a href="#" aria-label="TikTok"><img src="images/tiktok.svg" width="30" height="30" alt=""></a></li>
+          <li><a href="#" aria-label="Twitter"><img src="images/twitter.svg" width="30" height="30" alt=""></a></li>
+          <li><a href="#" aria-label="Instagram"><img src="images/instagram.svg" width="30" height="30" alt=""></a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Contact form logic from the instructor (unchanged) -->
+  <script src="form/contact.js" defer></script>
+</body>
+</html>

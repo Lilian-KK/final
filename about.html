@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Us – Boba Bubble</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manjari:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/about.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="site-brand" href="index.html">
+      <img src="images/logo-w-text-long.svg" width="340" height="54" alt="Boba Bubble">
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="cart.html">Cart</a>
+      <a href="menu.html">Menu</a>
+      <a href="contact.html">Contact</a>
+      <a href="about.html" aria-current="page">About Us</a>
+    </nav>
+  </header>
+
+  <main class="about-page">
+    <div class="about-inner">
+      <h1 class="about-title">About Boba Bubble</h1>
+
+      <div class="about-layout">
+        <section class="panel about-story" aria-labelledby="story-heading">
+          <h2 id="story-heading" class="panel-title">It always starts with one cup</h2>
+          <hr class="panel-divider">
+          <p>We believe a good drink can make anyone’s day better. The chewy pearls, the creamy tea, the way it changes with every sip. We aim to capture the same delight of a first sip, every sip. That’s why we brew our tea fresh throughout the day, cook our pearls in small batches so they’re always soft and bouncy, and never cut corners on ingredients. Every drink is made to order, just the way you like it, whether that’s half sweet with extra ice or loaded with every topping on the menu.</p>
+          <p>For us, boba is more than a drink. It’s the charge to start the day, a small treat between classes, a pick-me-up after a long workday, or a reason to catch up with a friend. Whatever brings you in, we want you to leave with a smile and a cup you can’t wait to finish. The Boba Bubble is a place where you can stay a while or stop by on your daily commute. We are always happy to serve you.</p>
+        </section>
+
+        <!-- Photo carousel: a new photo every 3 seconds; the red dots jump to any photo.
+             Pauses while the pointer or keyboard focus is on it. -->
+        <section class="photo-carousel" aria-roledescription="carousel" aria-label="Photos of our drinks" data-photo-carousel>
+          <div class="photo-slides">
+            <img class="is-active" src="images/about/about-1.jpg" width="530" height="600"
+                 alt="A hand holding an iced fruit tea with a patterned lid against a pink backdrop with confetti">
+            <img src="images/about/about-2.jpg" width="530" height="600" loading="lazy"
+                 alt="Close-up of a strawberry milk drink topped with thick cream foam">
+            <img src="images/about/about-3.jpg" width="502" height="568" loading="lazy"
+                 alt="Two hands toasting brown sugar milk teas with tiger-stripe syrup against a blue sky">
+            <img src="images/about/about-4.jpg" width="960" height="1086" loading="lazy"
+                 alt="Brown sugar boba milk tea beside bowls of tapioca pearls and brown sugar on a wooden table">
+            <img src="images/about/about-5.jpg" width="959" height="1086" loading="lazy"
+                 alt="Glasses of freshly brewed tea surrounded by bowls of loose tea leaves">
+            <img src="images/about/about-6.jpg" width="795" height="899" loading="lazy"
+                 alt="Iced milk tea with pearls next to a bowl of rolled oolong tea leaves">
+            <img src="images/about/about-7.jpg" width="447" height="506" loading="lazy"
+                 alt="Taro milk tea with pearls beside a sliced taro root and a cup of milk">
+          </div>
+          <div class="carousel-dots photo-dots" role="group" aria-label="Choose a photo" data-photo-dots></div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-info">
+      <div class="footer-group">
+        <p>Meet us in Person at</p>
+        <p><a class="footer-address" href="https://www.google.com/maps/search/?api=1&amp;query=1235+Broadway,+New+York,+NY+10001" target="_blank" rel="noopener">1235 Broadway, New York, NY 10001</a></p>
+      </div>
+      <div class="footer-group">
+        <p>Or find us Online</p>
+        <ul class="socials">
+          <li><a href="#" aria-label="TikTok"><img src="images/tiktok.svg" width="30" height="30" alt=""></a></li>
+          <li><a href="#" aria-label="Twitter"><img src="images/twitter.svg" width="30" height="30" alt=""></a></li>
+          <li><a href="#" aria-label="Instagram"><img src="images/instagram.svg" width="30" height="30" alt=""></a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
