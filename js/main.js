@@ -35,15 +35,8 @@ function addToCart(id, name, options = {}, qty = 1) {
   saveCart(cart);
 }
 
-/* ===== Order buttons → add item, go to cart ===== */
-document.addEventListener('click', event => {
-  const btn = event.target.closest('.btn-order');
-  if (!btn) return;
-
-  const { item, name } = btn.dataset;
-  if (item) addToCart(item, name);
-  // The link's href (cart.html) handles the navigation.
-});
+/* Homepage Order buttons are plain links to drink.html?id=<drink>,
+   where the drink is customized and added to the cart. */
 
 /* ===== Carousel: new image + drink name every 3 seconds =====
    Red dots under the Order button let the user jump to any drink. */
@@ -90,7 +83,7 @@ if (carousel) {
 
     btn.dataset.item = slide.dataset.item;
     btn.dataset.name = slide.dataset.name;
-    btn.href = `cart.html?item=${slide.dataset.item}`;
+    btn.href = `drink.html?id=${slide.dataset.item}`;
   }
 
   function restartTimer() {
