@@ -1,0 +1,16 @@
+Boba Bubble
+    CONTACT
+        - Kori Ono - kono@bobabubble.com
+    LOCATION
+        - 1235 Broadway, New York, NY 10001 (replaces Dunkin Donuts)
+    COMPETITION
+        - Teapulse (65 W 30th St, New York, NY 10001)
+        - Kung Fu Tea (11 W 32nd St #9, Manhattan, NY 10001)
+        - Gong Cha (12 W 32nd St, New York, NY 10001)
+    PERSONAS
+        - 1. Maya is a college student who saw the new Yogurt Peach Drink on TikTok and wants to try it today.
+            - Path: She taps the link in the post and lands on the homepage on her phone, where the "New! Yogurt Peach Drink" card is the first thing she sees. She opens the Menu, filters to Fruit drinks, and taps the peach yogurt drink to see its photo, price and description. She taps the address in the footer to open directions in Google Maps and leaves to walk over with her friends.
+        - 2. Daniel is an office manager near Herald Square who orders afternoon drinks for his team of ten every Friday.
+            - Path: He finds the site through a Google search on his work laptop and goes straight to the Menu. He uses Quick add for everyone who wants their drink as usual, then opens the drink details page for the rest to set each person's sweetness, ice level and note. On the Cart page he checks every line and the running total against his budget, enters a promo code, and leaves from checkout.
+        - 3. Priya is a commuter who is lactose intolerant and is deciding between Boba Bubble and the Gong Cha around the corner.
+            - Path: She arrives from the Google Maps listing and opens the Menu, filtering to Freshly brewed and Fruit drinks. She opens a few drink details pages to read the descriptions and included toppings and picks a less sweet option. When she can't tell what milk a drink uses, she goes to the Contact page, sends a question through the form, checks the Hours card to see how late the shop is open, and leaves.
